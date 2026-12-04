@@ -25,14 +25,14 @@ case "${1}" in
         ${RM} -fr -- "${OUTPUT_DIRECTORY}" "node-modules"
         echo 'Installing npm dependencies ...'
         # Install everything fresh
-        npm ci
+        npm ci --allow-git=all
         ;;
     "")
         # Cleanup build output only
         ${RM} -fr -- "${OUTPUT_DIRECTORY}"
         echo 'Installing npm dependencies ...'
         # Update pre-installed packes
-        npm install
+        npm install --allow-git=all
         ;;
     *) 
         echo "Invalid build parameter: \"${1}\" ... exiting ...\n"
