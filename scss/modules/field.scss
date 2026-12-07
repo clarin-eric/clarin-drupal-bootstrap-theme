@@ -14,7 +14,8 @@
 
 // New search page
 .view-search {
-  .field--type-daterange {
+  .field--type-daterange,
+  .field--type-smartdate {
     display: inline-block;
     font-weight: 600;
     width: 100%;
