@@ -111,11 +111,13 @@ ul {
   opacity: 0.8;
 }
 
-.node--view-mode-date-only .field--type-daterange .btn-group.dropend {
+.node--view-mode-date-only .field--type-daterange .btn-group.dropend,
+.node--view-mode-date-only .field--type-smartdate .btn-group.dropend {
   display: block;
 }
 
-article:not(.node--view-mode-date-only) .field--type-daterange .btn-group.dropend {
+article:not(.node--view-mode-date-only) .field--type-daterange .btn-group.dropend,
+article:not(.node--view-mode-date-only) .field--type-smartdate .btn-group.dropend {
   float: right;
 }
 
