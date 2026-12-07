@@ -38,6 +38,12 @@
       ).after(`<p class="mt-2 text-black-50">\
           <small><i class="fa-regular fa-clock">&nbsp;</i>  Please note that times above are displayed in your local timezone: ${getTimeZone()}. Current time in ${getTimeZone()} is: <strong id="clock">${getTime()}</strong></small>\
         </p>`);
+      $(
+        ".node--type-event.node--view-mode-full .field--name-field-event-date",
+        document
+      ).after(`<p class="mt-2 text-black-50">\
+          <small><i class="fa-regular fa-clock">&nbsp;</i>  Please note that times above are displayed in your local timezone: ${getTimeZone()}. Current time in ${getTimeZone()} is: <strong id="clock">${getTime()}</strong></small>\
+        </p>`);
 
       function updateTime() {
         const clock = document.getElementById("clock");
