@@ -30,10 +30,6 @@
         tocInitialized = true;
 
         Toc.init({ $nav, $scope });
-
-        if (window.bootstrap && bootstrap.ScrollSpy) {
-          bootstrap.ScrollSpy.getOrCreateInstance(scrollElem).refresh();
-        }
       });
     }
   };
